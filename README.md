@@ -1,4 +1,4 @@
-# Copilot Studio Terminal App# Copilot Studio Terminal App
+# Copilot Studio Terminal App# Copilot Studio Terminal App# Copilot Studio Terminal App
 
 
 
@@ -14,7 +14,7 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
 - 🔐 Simple authentication using Direct Line secret
 
-- 💡 Support for suggested actions from the agent## FeaturesA simple Node.js terminal application that integrates with Microsoft Bot Framework bots using the Direct Line API.A simple Node.js terminal application that integrates with Microsoft Copilot Studio using the `@microsoft/agents-copilotstudio-client` package.
+- 💡 Support for suggested actions from the agent## FeaturesA simple Node.js terminal application that integrates with Microsoft Copilot Studio agents using the Direct Line API.
 
 - 🎯 Simple command interface with help and exit commands
 
@@ -30,7 +30,7 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
    ```bash
 
-   node --version- 💡 Support for suggested actions from the agent## Features## Features
+   node --version- 💡 Support for suggested actions from the agent## FeaturesA simple Node.js terminal application that integrates with Microsoft Bot Framework bots using the Direct Line API.A simple Node.js terminal application that integrates with Microsoft Copilot Studio using the `@microsoft/agents-copilotstudio-client` package.
 
    ```
 
@@ -38,7 +38,7 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
 2. **A Copilot Studio Agent**
 
-   - An agent created in Microsoft Copilot Studio- 🌐 Works with any Copilot Studio agent that supports Direct Line
+   - An agent created in Microsoft Copilot Studio- 🌐 Direct connection to Copilot Studio agents via Direct Line API
 
    - Agent must be published and accessible
 
@@ -46,7 +46,7 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
 3. **Direct Line Secret**
 
-   - Agent must have Web Channel Security configured in Copilot Studio## Prerequisites- 🤖 Interactive terminal chat with any Bot Framework bot- 🤖 Interactive terminal chat with your Copilot Studio agent
+   - Agent must have Web Channel Security configured in Copilot Studio## Prerequisites- 🤖 Interactive terminal chat with Copilot Studio agents
 
 
 
@@ -54,7 +54,7 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
 
 
-### 1. Get Direct Line Secret from Copilot Studio1. **Node.js** version 20 or higher- 🔐 Simple authentication using Direct Line secret or token- 🔐 Secure authentication using Azure AD/Entra ID client credentials flow
+### 1. Get Direct Line Secret from Copilot Studio1. **Node.js** version 20 or higher- 🔐 Simple authentication using Direct Line secret
 
 
 
@@ -62,7 +62,7 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
 2. Select your agent
 
-3. Navigate to **Settings** > **Security** > **Web Channel Security**   node --version- 💡 Support for suggested actions from the bot- 💡 Support for suggested actions from the agent
+3. Navigate to **Settings** > **Security** > **Web Channel Security**   node --version- 💡 Support for suggested actions from the agent## Features## Features
 
 4. Copy one of the **secret keys**
 
@@ -70,19 +70,19 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
 ### 2. Configure the Application
 
-- 🎯 Simple command interface with help and exit commands- 🎯 Simple command interface with help and exit commands
+- 🎯 Simple command interface with help and exit commands
 
 1. Copy the environment template:
 
-   ```bash2. **A Copilot Studio Agent** - You need:
+   ```bash2. **A Copilot Studio Agent**
 
    cp .env.template .env
 
-   ```   - An agent created in Microsoft Copilot Studio- 🌐 Works with any bot that supports Direct Line channel- 🏢 App-only authentication (no user interaction required)
+   ```   - An agent created in Microsoft Copilot Studio- 🌐 Works with any Copilot Studio agent that supports Direct Line
 
 
 
-2. Edit `.env` with your configuration:   - Access to the agent's security settings
+2. Edit `.env` with your configuration:   - Agent must be published and accessible
 
    ```bash
 
@@ -90,150 +90,385 @@ A simple Node.js terminal application that integrates with Microsoft Copilot Stu
 
    DIRECT_LINE_BASE_URL="https://directline.botframework.com"
 
-   USER_ID="dl_terminal_user"3. **Direct Line Secret** - Your agent must have Web Channel Security configured
+   USER_ID="dl_terminal_user"3. **Direct Line Secret**
 
    ```
 
-## Prerequisites## Prerequisites
+   - Agent must have Web Channel Security configured in Copilot Studio## Prerequisites- 🤖 Interactive terminal chat with any Bot Framework bot- 🤖 Interactive terminal chat with your Copilot Studio agent
 
 #### Configuration Options:
 
-## Setup Instructions
+
 
 - **DIRECT_LINE_SECRET** (Required): Secret key from Copilot Studio Web Channel Security
 
-- **DIRECT_LINE_BASE_URL** (Optional): API endpoint - use regional for better performance:
+- **DIRECT_LINE_BASE_URL** (Optional): API endpoint - use regional for better performance:## Setup Instructions
 
   - Global: `https://directline.botframework.com` (default)
 
-  - Europe: `https://europe.directline.botframework.com`### 1. Get Direct Line Secret from Copilot Studio
+  - Europe: `https://europe.directline.botframework.com`
 
   - India: `https://india.directline.botframework.com`
 
-- **USER_ID** (Optional): Unique user identifier (auto-generated if not provided)1. **Node.js** version 20 or higher1. **Node.js** version 20 or higher
+- **USER_ID** (Optional): Unique user identifier (auto-generated if not provided)### 1. Get Direct Line Secret from Copilot Studio1. **Node.js** version 20 or higher- 🔐 Simple authentication using Direct Line secret or token- 🔐 Secure authentication using Azure AD/Entra ID client credentials flow
 
 
 
-## Installation and Usage1. Go to [Copilot Studio](https://copilotstudio.microsoft.com/)
+## Installation and Usage
 
 
 
-1. **Install dependencies:**2. Select your agent   ```bash   ```bash
+1. **Install dependencies:**1. Go to [Copilot Studio](https://copilotstudio.microsoft.com/)   ```bash
 
    ```bash
 
-   npm install3. Go to **Settings** > **Security** > **Web Channel Security**
+   npm install2. Select your agent
 
    ```
 
-4. Copy one of the **secret keys**   node --version   node --version
+3. Navigate to **Settings** > **Security** > **Web Channel Security**   node --version- 💡 Support for suggested actions from the bot- 💡 Support for suggested actions from the agent
 
 2. **Build the application:**
 
-   ```bash
+   ```bash4. Copy one of the **secret keys**
 
    npm run build
-
-   ```### 2. Configure the Application   ```   ```
-
-
-
-3. **Start the application:**
-
-   ```bash
-
-   npm start1. Copy the environment template:
-
-   ```
-
-   ```bash
-
-4. **For development (build + start):**
-
-   ```bash   cp .env.template .env2. **A Bot Framework Bot** - You need either:2. **A Copilot Studio Agent** - You need either:
-
-   npm run dev
 
    ```   ```
 
 
 
-## Usage   - A bot created in Azure Bot Service, OR   - An agent created in Microsoft Copilot Studio, OR
+3. **Start the application:**### 2. Configure the Application
+
+   ```bash
+
+   npm start- 🎯 Simple command interface with help and exit commands- 🎯 Simple command interface with help and exit commands
+
+   ```
+
+1. Copy the environment template:
+
+4. **For development (build + start):**
+
+   ```bash   ```bash2. **A Copilot Studio Agent** - You need:
+
+   npm run dev
+
+   ```   cp .env.template .env
 
 
 
-Once started, the application will:2. Edit `.env` with your configuration:
+## Usage   ```   - An agent created in Microsoft Copilot Studio- 🌐 Works with any bot that supports Direct Line channel- 🏢 App-only authentication (no user interaction required)
 
 
 
-1. Load configuration from your `.env` file   ```bash   - A Copilot Studio agent with Direct Line channel enabled, OR     - Access to an existing agent
+Once started, the application will:
+
+
+
+1. Load configuration from your `.env` file2. Edit `.env` with your configuration:   - Access to the agent's security settings
 
 2. Authenticate using Direct Line secret
 
-3. Start a new conversation with your Copilot Studio agent   DIRECT_LINE_SECRET="your_direct_line_secret_here"
+3. Start a new conversation with your Copilot Studio agent   ```bash
 
 4. Display any welcome messages and suggested actions
 
-5. Enter an interactive chat session   DIRECT_LINE_BASE_URL="https://directline.botframework.com"   - Any other Bot Framework-compatible bot
+5. Enter an interactive chat session   DIRECT_LINE_SECRET="your_direct_line_secret_here"
 
 
 
-### Available Commands   USER_ID="dl_terminal_user"
+### Available Commands   DIRECT_LINE_BASE_URL="https://directline.botframework.com"
 
 
 
-- `help` - Show available commands   ```3. **Azure App Registration** - A Web Application Registration with:
+- `help` - Show available commands   USER_ID="dl_terminal_user"3. **Direct Line Secret** - Your agent must have Web Channel Security configured
 
 - `exit` - Exit the application
 
-- Any other text will be sent to your Copilot Studio agent
+- Any other text will be sent to your Copilot Studio agent   ```
 
 
 
-### Example Session#### Configuration Options:3. **Direct Line Channel** - Your bot must have the Direct Line channel configured with a secret key   - `CopilotStudio.Copilots.Invoke` API permission
+### Example Session## Prerequisites## Prerequisites
 
 
 
-```
+```#### Configuration Options:
 
 🚀 Starting Direct Line Bot Terminal...
 
-- **DIRECT_LINE_SECRET** (Required): The secret key from Copilot Studio Web Channel Security   - A client secret configured in "Certificates & secrets"
+## Setup Instructions
 
 Base URL: https://directline.botframework.com
 
-User ID: dl_terminal_user- **DIRECT_LINE_BASE_URL** (Optional): API endpoint. Use regional endpoints for better performance:
+User ID: dl_terminal_user- **DIRECT_LINE_SECRET** (Required): Secret key from Copilot Studio Web Channel Security
 
 🚀 Starting conversation...
 
-✅ Conversation started!  - Global: `https://directline.botframework.com` (default)## Setup Instructions
+✅ Conversation started!- **DIRECT_LINE_BASE_URL** (Optional): API endpoint - use regional for better performance:
 
 
 
-🎉 Connected to bot via Direct Line!  - Europe: `https://europe.directline.botframework.com`
+🎉 Connected to bot via Direct Line!  - Global: `https://directline.botframework.com` (default)
 
 Conversation ID: abc123-def456-ghi789
 
-  - India: `https://india.directline.botframework.com`## Setup Instructions
+  - Europe: `https://europe.directline.botframework.com`### 1. Get Direct Line Secret from Copilot Studio
 
 Type "help" for available commands or "exit" to quit.
 
-- **USER_ID** (Optional): Unique identifier for the user (auto-generated if not provided)
+  - India: `https://india.directline.botframework.com`
 
 🤖 Welcome message:
 
-🤖 Hello! I'm here to help you. What can I do for you today?### 1. Enable Direct Line Channel for Your Bot
+🤖 Hello! I'm here to help you. What can I do for you today?- **USER_ID** (Optional): Unique user identifier (auto-generated if not provided)1. **Node.js** version 20 or higher1. **Node.js** version 20 or higher
 
 
 
-💡 Suggested actions:## Installation and Usage
+💡 Suggested actions:
 
   • Get started
 
-  • Learn more### 1. Create an Agent in Copilot Studio
+  • Learn more## Installation and Usage1. Go to [Copilot Studio](https://copilotstudio.microsoft.com/)
 
   • Contact support
 
+
+
+>>>: Hello
+
+1. **Install dependencies:**2. Select your agent   ```bash   ```bash
+
+🤖 Thinking...
+
+   ```bash
+
+🤖 Hi there! How can I assist you today?
+
+   npm install3. Go to **Settings** > **Security** > **Web Channel Security**
+
+>>>: exit
+
+   ```
+
+Goodbye! 👋
+
+```4. Copy one of the **secret keys**   node --version   node --version
+
+
+
+## Troubleshooting2. **Build the application:**
+
+
+
+### Authentication Issues   ```bash
+
+
+
+#### 401 Unauthorized   npm run build
+
+- **Cause**: Invalid or expired Direct Line secret
+
+- **Solution**:    ```### 2. Configure the Application   ```   ```
+
+  1. Verify your Direct Line secret is correct
+
+  2. Check Copilot Studio > Settings > Security > Web Channel Security
+
+  3. Generate a new secret if the current one has expired
+
+3. **Start the application:**
+
+#### 403 Forbidden  
+
+- **Cause**: Direct Line channel not enabled or insufficient permissions   ```bash
+
+- **Solution**:
+
+  1. Ensure Web Channel Security is configured in Copilot Studio   npm start1. Copy the environment template:
+
+  2. Verify the secret has the required permissions
+
+  3. Check if there are any regional restrictions   ```
+
+
+
+### Connection Issues   ```bash
+
+
+
+#### Agent Not Responding4. **For development (build + start):**
+
+- **Cause**: Agent is not published or not accessible
+
+- **Solution**:   ```bash   cp .env.template .env2. **A Bot Framework Bot** - You need either:2. **A Copilot Studio Agent** - You need either:
+
+  1. Verify your Copilot Studio agent is properly published
+
+  2. Check agent logs for any errors in Copilot Studio   npm run dev
+
+  3. Test the agent using the built-in test chat in Copilot Studio first
+
+   ```   ```
+
+#### Regional Agent Issues
+
+- **Cause**: Using global endpoint for a regional agent
+
+- **Solution**: Update `DIRECT_LINE_BASE_URL` to match your agent's region:
+
+  - Europe: `https://europe.directline.botframework.com`## Usage   - A bot created in Azure Bot Service, OR   - An agent created in Microsoft Copilot Studio, OR
+
+  - India: `https://india.directline.botframework.com`
+
+
+
+### Configuration Issues
+
+Once started, the application will:2. Edit `.env` with your configuration:
+
+- Ensure all required environment variables are set in your `.env` file
+
+- Verify your Direct Line secret is not expired
+
+- Check that your Copilot Studio agent has Web Channel Security enabled
+
+1. Load configuration from your `.env` file   ```bash   - A Copilot Studio agent with Direct Line channel enabled, OR     - Access to an existing agent
+
+### Build/Runtime Issues
+
+2. Authenticate using Direct Line secret
+
+- Ensure you're using Node.js 20 or higher
+
+- Make sure all dependencies are installed with `npm install`3. Start a new conversation with your Copilot Studio agent   DIRECT_LINE_SECRET="your_direct_line_secret_here"
+
+- Check that your `.env` file is properly configured
+
+4. Display any welcome messages and suggested actions
+
+## Project Structure
+
+5. Enter an interactive chat session   DIRECT_LINE_BASE_URL="https://directline.botframework.com"   - Any other Bot Framework-compatible bot
+
+```
+
+repository-root/
+
+├── src/
+
+│   └── index.ts              # Main application entry point### Available Commands   USER_ID="dl_terminal_user"
+
+├── dist/                     # Compiled JavaScript (generated)
+
+├── package.json              # Project dependencies and scripts
+
+├── tsconfig.json             # TypeScript configuration
+
+├── .env.template             # Environment variables template- `help` - Show available commands   ```3. **Azure App Registration** - A Web Application Registration with:
+
+├── .env                      # Your actual environment config (not committed)
+
+└── README.md                 # This file- `exit` - Exit the application
+
+```
+
+- Any other text will be sent to your Copilot Studio agent
+
+## How Direct Line API Works
+
+
+
+This application uses the Direct Line API 3.0 to communicate with your Copilot Studio agent:
+
+### Example Session#### Configuration Options:3. **Direct Line Channel** - Your bot must have the Direct Line channel configured with a secret key   - `CopilotStudio.Copilots.Invoke` API permission
+
+1. **Authentication**: Uses a secret from Copilot Studio Web Channel Security
+
+2. **Conversation**: Starts a new conversation and gets a conversation ID
+
+3. **Messaging**: Sends user messages and polls for agent responses
+
+4. **Activities**: Handles different types of activities (messages, suggested actions, etc.)```
+
+
+
+### API Flow:🚀 Starting Direct Line Bot Terminal...
+
+```
+
+Terminal App → Direct Line API → Copilot Studio Agent- **DIRECT_LINE_SECRET** (Required): The secret key from Copilot Studio Web Channel Security   - A client secret configured in "Certificates & secrets"
+
+     ↑                                    ↓
+
+     ← Direct Line API ← Agent ResponseBase URL: https://directline.botframework.com
+
+```
+
+User ID: dl_terminal_user- **DIRECT_LINE_BASE_URL** (Optional): API endpoint. Use regional endpoints for better performance:
+
+## Dependencies
+
+🚀 Starting conversation...
+
+- `axios` - HTTP client for Direct Line API calls
+
+- `readline` - Built-in Node.js module for terminal input✅ Conversation started!  - Global: `https://directline.botframework.com` (default)## Setup Instructions
+
+
+
+## Supported Agent Types
+
+
+
+This application works with:🎉 Connected to bot via Direct Line!  - Europe: `https://europe.directline.botframework.com`
+
+
+
+- ✅ Copilot Studio agents with Web Channel Security enabledConversation ID: abc123-def456-ghi789
+
+- ✅ Azure Bot Service bots with Direct Line channel
+
+- ✅ Bot Framework SDK bots (v4) with Direct Line support  - India: `https://india.directline.botframework.com`## Setup Instructions
+
+- ✅ Custom bots implementing Bot Framework protocol
+
+Type "help" for available commands or "exit" to quit.
+
+## Security Considerations
+
+- **USER_ID** (Optional): Unique identifier for the user (auto-generated if not provided)
+
+- **Secrets**: Keep your Direct Line secret secure and don't commit it to version control
+
+- **User IDs**: The application generates unique user IDs with the `dl_` prefix for security🤖 Welcome message:
+
+- **Tokens**: The application uses secrets for simplicity, but consider tokens for production
+
+- **Regional**: Use regional endpoints when possible to keep data within geographical boundaries🤖 Hello! I'm here to help you. What can I do for you today?### 1. Enable Direct Line Channel for Your Bot
+
+
+
+## License
+
+
+
+This project is licensed under the MIT License.💡 Suggested actions:## Installation and Usage
+
+
+
+## Additional Resources  • Get started
+
+
+
+- [Direct Line API Documentation](https://learn.microsoft.com/azure/bot-service/rest-api/bot-framework-rest-direct-line-3-0-api-reference)  • Learn more### 1. Create an Agent in Copilot Studio
+
+- [Copilot Studio Documentation](https://learn.microsoft.com/microsoft-copilot-studio/)
+
+- [Bot Framework Documentation](https://docs.microsoft.com/azure/bot-service/)  • Contact support
+
+- [Copilot Studio](https://copilotstudio.microsoft.com/)
 1. **Install dependencies:**
 
 >>>: Hello
