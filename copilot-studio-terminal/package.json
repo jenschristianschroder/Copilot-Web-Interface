@@ -1,0 +1,28 @@
+{
+  "name": "copilot-studio-terminal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple terminal app to integrate with Copilot Studio agents via Direct Line API",
+  "author": "Microsoft",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "type": "module",
+  "scripts": {
+    "prebuild": "npm ci",
+    "build": "tsc --build",
+    "prestart": "npm run build",
+    "start": "node --env-file .env ./dist/index.js",
+    "dev": "npm run build && npm start",
+    "clear-cache": "node -e \"console.log('ℹ️  Direct Line API does not use token caching'); console.log('   Each conversation uses fresh tokens')\""
+  },
+  "dependencies": {
+    "axios": "^1.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
